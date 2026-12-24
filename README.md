@@ -23,11 +23,9 @@ I run <a href="https://uphillsolutions.tech/?utm_source=github&utm_medium=profil
 
 A few things I've built:
 
-- A mediation platform for high-conflict co-parenting, where any message can become court evidence. Over several years, I've moved its operations off manual work one system at a time.
-- A compliance import that took 10 hours now takes under 2 minutes. It has since processed nearly 39,000 records.
-- A monthly job that ran six hours into the workday now takes 15 minutes, on a $5-a-month server.
-- A 10-second page load cut to 2 seconds, without a rewrite.
-- A bot attack on a public signup form, shut down within days without locking out a single real user.
+- A mediation platform for high-conflict co-parenting, where any message can become court evidence. It flags risky words and phrases, AI does the first pass, and a person makes the final call.
+- A client's app lived in one 5,700-line file, and they paid by the hour for me to find things in it. Now every piece has its own place.
+- A monthly job that took over six hours now takes 15 minutes, on a $5-a-month server.
 
 Depending on the job, I work in Knack, Ruby, Node, Go, Rust or Google Apps Script.
 
