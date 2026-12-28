@@ -148,7 +148,7 @@
           data-testid="lang-progress"
           x="109.08"
           y="0"
-          width="42.68"
+          width="42.69"
           height="8"
           fill="#f1e05a"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="151.76"
+          x="151.76999999999998"
           y="0"
-          width="30.46"
+          width="30.45"
           height="8"
           fill="#44a51c"
         />
@@ -166,7 +166,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="182.22"
+          x="182.21999999999997"
           y="0"
           width="18.27"
           height="8"
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="200.49"
+          x="200.48999999999998"
           y="0"
-          width="14.56"
+          width="14.55"
           height="8"
           fill="#89e051"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="215.05"
+          x="215.04"
           y="0"
-          width="13.13"
+          width="13.15"
           height="8"
           fill="#000080"
         />
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="228.18"
+          x="228.19"
           y="0"
-          width="12.08"
+          width="12.07"
           height="8"
           fill="#663399"
         />
@@ -206,9 +206,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="240.26000000000002"
+          x="240.26"
           y="0"
-          width="19.75"
+          width="19.740000000000002"
           height="8"
           fill="#00ADD8"
         />
@@ -226,7 +226,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 17.07%
+        JavaScript 17.08%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -254,7 +254,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#000080" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Lua 5.25%
+        Lua 5.26%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
